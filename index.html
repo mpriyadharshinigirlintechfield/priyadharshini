@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priyadharshini M | Software Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/4b6b6f0d2f.js" crossorigin="anonymous"></script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+color:white;
+scroll-behavior:smooth;
+}
+
+section{padding:80px 10%;}
+
+h2{
+text-align:center;
+margin-bottom:50px;
+color:#c084fc;
+font-size:32px;
+}
+
+nav{
+position:fixed;
+width:100%;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav ul{display:flex;list-style:none;}
+nav ul li{margin-left:20px;}
+nav ul li a{color:white;text-decoration:none;}
+nav ul li a:hover{color:#c084fc;}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.hero-text{max-width:50%;}
+.hero-text h1{font-size:45px;}
+.hero-text span{color:#c084fc;}
+.hero-text p{margin:20px 0;color:#ccc;}
+
+.hero img{
+width:320px;
+border-radius:20px;
+box-shadow:0 0 40px #a855f7;
+}
+
+.btn{
+display:inline-block;
+padding:10px 18px;
+background:#a855f7;
+color:white;
+text-decoration:none;
+border-radius:8px;
+margin-right:10px;
+}
+.btn:hover{background:#9333ea;}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:15px;
+margin-bottom:20px;
+transition:0.3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 0 15px #a855f7;}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+img{
+width:100%;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.timeline{
+border-left:3px solid #a855f7;
+padding-left:20px;
+}
+.timeline-item{margin-bottom:30px;}
+
+.skills i{
+font-size:30px;
+margin-right:10px;
+color:#c084fc;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:8px;
+}
+
+button{
+padding:12px;
+width:100%;
+background:#a855f7;
+border:none;
+color:white;
+border-radius:8px;
+}
+button:hover{background:#9333ea;}
+
+footer{text-align:center;padding:20px;background:#111;}
+
+@media(max-width:900px){
+.hero{flex-direction:column;text-align:center;}
+.hero-text{max-width:100%;}
+.hero img{margin-top:30px;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<h2>Priyadharshini</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#achievements">Achievements</a></li>
+<li><a href="#certificates">Certificates</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Hi, I'm <span>Priyadharshini M</span></h1>
+<h3>Software Developer</h3>
+<p>Aspiring Software Developer (CGPA: 8.4) passionate about scalable systems, AI & Web Development.</p>
+<a href="resume.pdf" class="btn">Download Resume</a>
+<a href="https://linkedin.com/in/priyadharshini-dev" class="btn">LinkedIn</a>
+</div>
+<img src="yourphoto.jpg">
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+Aspiring Software Developer from Theni, Tamil Nadu. Strong foundation in Python, Web Development, Distributed Systems and AI.
+Recognized with Academic Excellence Award. Passionate about solving real-world problems through technology.
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience Timeline</h2>
+<div class="timeline">
+
+<div class="timeline-item card">
+<h3>Infosys Springboard – Pragati (Dec 2025 – Feb 2026)</h3>
+<img src="infosys.jpg">
+<p>Completed 12-week industry-level program. Gained strong industry skills, discipline, and problem-solving confidence.</p>
+</div>
+
+<div class="timeline-item card">
+<h3>Frontend Developer – RSun Tech (July 2025 – Aug 2025)</h3>
+<img src="rsun.jpg">
+<p>Built E-Commerce Makeup Website with dynamic components and API integration.</p>
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+
+<div class="card">
+<img src="booksales.jpg">
+<h3>Book Sales Application (Firebase Studio) – 2025</h3>
+<p>Integrated Firebase real-time database and AI prompts. Built scalable and responsive UI.</p>
+</div>
+
+<div class="card">
+<h3>Distributed Log Processing (PySpark)</h3>
+<p>Built distributed system for large-scale log analysis using PySpark.</p>
+</div>
+
+<div class="card">
+<h3>Student Complaint Management System</h3>
+<p>CRUD-based MySQL integrated complaint tracking system.</p>
+</div>
+
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid skills">
+<div class="card"><i class="fab fa-python"></i>Python</div>
+<div class="card"><i class="fab fa-js"></i>JavaScript</div>
+<div class="card"><i class="fab fa-html5"></i>HTML</div>
+<div class="card"><i class="fab fa-css3-alt"></i>CSS</div>
+<div class="card"><i class="fab fa-react"></i>React</div>
+<div class="card"><i class="fas fa-database"></i>MySQL</div>
+<div class="card"><i class="fab fa-git-alt"></i>Git</div>
+<div class="card"><i class="fas fa-fire"></i>Firebase</div>
+</div>
+</section>
+
+<section id="achievements">
+<h2>Achievements</h2>
+<div class="grid">
+
+<div class="card">
+<img src="academic.jpg">
+<h3>Academic Excellence Award – 16th College Day</h3>
+</div>
+
+<div class="card">
+<img src="hackathon.jpg">
+<h3>Top 25 – NSCET 36-Hour Hackathon</h3>
+<p>Developed Consumer Complaint Tracking & Monitoring Mechanism.</p>
+</div>
+
+<div class="card">
+<img src="gemini.jpg">
+<h3>Google Gemini Student Ambassador</h3>
+</div>
+
+<div class="card">
+<img src="buildathon.jpg">
+<h3>India AI Impact Buildathon 2026 (GUVI + HCL)</h3>
+</div>
+
+<div class="card">
+<img src="international.jpg">
+<h3>International Hackathon 360° – AI Semantic Search</h3>
+</div>
+
+</div>
+</section>
+
+<section id="certificates">
+<h2>Research & Certifications</h2>
+<div class="grid">
+
+<div class="card">
+<img src="research.jpg">
+<h3>Data-Driven Prediction of Academic Success (NCEAIMLCP’25)</h3>
+</div>
+
+<div class="card">
+<img src="gasmonitor.jpg">
+<h3>Real-Time Gas Monitoring in Space – Kodaikanal Observatory</h3>
+</div>
+
+<div class="card">
+<img src="nptel.jpg">
+<h3>NPTEL Python for Data Science (66%)</h3>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<form onsubmit="return sendMessage()">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+<footer>
+© 2026 Priyadharshini M | All Rights Reserved
+</footer>
+
+<script>
+function sendMessage(){
+alert("Message Sent Successfully!");
+return false;
+}
+</script>
+
+</body>
+</html>
+
+
+
+
